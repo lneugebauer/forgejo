@@ -1,4 +1,4 @@
-FROM code.forgejo.org/forgejo/forgejo:15.0.13
+FROM code.forgejo.org/forgejo/forgejo:15.0.14
 
 RUN apk update && \
     apk add ruby ruby-dev build-base && \
